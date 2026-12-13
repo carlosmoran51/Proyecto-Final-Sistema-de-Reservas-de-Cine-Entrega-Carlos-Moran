@@ -1,61 +1,80 @@
-🎬 CineMax – Sistema de Reservas de Cine
+# 🎬 CineMax | Sistema de Reservas de Cine
 
-Descripción del proyecto
+<p align="center">
+  **Sistema de gestión y reservas de asientos para funciones de cine, desarrollado en Python.**
+</p>
 
-CineMax es un programa desarrollado en Python que permite gestionar las reservas de asientos para funciones de cine. Su objetivo es facilitar la administración de las funciones, la disponibilidad de asientos y las reservas realizadas por los usuarios.
+---
 
-Este proyecto fue desarrollado como parte del Proyecto Final de la asignatura, aplicando conocimientos de programación y estructuras de datos en Python.
+## 📌 Descripción del proyecto
 
-Funcionalidades principales
+**CineMax** es una aplicación desarrollada en Python que permite administrar funciones de cine y gestionar las reservas de asientos de manera sencilla y organizada.
 
-Visualización de las funciones disponibles.
+El sistema facilita el control de disponibilidad, la asignación de asientos y la administración de las reservas, proporcionando una solución práctica para la gestión de funciones cinematográficas.
 
-Consulta de asientos disponibles.
+Este proyecto forma parte del **Proyecto Final de la asignatura**, cuyo propósito es aplicar los conocimientos adquiridos sobre programación, lógica computacional, estructuras de datos y manejo de archivos.
 
-Reserva de asientos.
+## ✨ Funcionalidades principales
 
-Cancelación de reservas.
+| Funcionalidad | Descripción |
+|---|---|
+| 🎞️ Funciones disponibles | Visualización de las funciones de cine. |
+| 💺 Consulta de asientos | Permite consultar los asientos disponibles. |
+| 🎟️ Reservas | Registro de reservas de asientos. |
+| ❌ Cancelaciones | Permite cancelar reservas existentes. |
+| 📊 Disponibilidad | Control de los asientos ocupados y libres. |
+| 💾 Persistencia de datos | Almacenamiento de información mediante archivos JSON. |
 
-Control de disponibilidad de los asientos.
+## 🛠️ Tecnologías utilizadas
 
-Gestión de las funciones de cine.
+| Tecnología | Uso |
+|---|---|
+| 🐍 Python 3 | Lenguaje de programación principal. |
+| 📄 JSON | Almacenamiento de información. |
+| 🔧 Git | Control de versiones. |
+| 🐙 GitHub | Administración y alojamiento del repositorio. |
 
-Almacenamiento de información del programa.
+## 📁 Estructura del proyecto
 
-Tecnologías utilizadas
-
-Python 3
-
-JSON para el almacenamiento de datos.
-
-Git y GitHub para el control de versiones.
-
-
-Estructura del proyecto
-
+```text
 CineMax/
-├── main.py
-├── README.md
+│
+├── main.py       # Programa principal
+├── README.md     # Documentación del proyecto
+│
+└── ...
+```
 
+## 🚀 Instalación y ejecución
 
-Ejecución del programa
+### 1. Clonar el repositorio
 
-Clonar el repositorio:
-
+```bash
 git clone https://github.com/carlosmoran51/Proyecto-Final-Sistema-de-Reservas-de-Cine-Entrega-Carlos-Moran.git
+```
 
-Entrar en la carpeta:
+### 2. Acceder al directorio
 
+```bash
 cd Proyecto-Final-Sistema-de-Reservas-de-Cine-Entrega-Carlos-Moran
+```
 
-Ejecutar el programa:
+### 3. Ejecutar el programa
 
+```bash
 python main.py
+```
 
+## 👨‍💻 Autor
 
+**Carlos Morán**
 
-Autor
+Proyecto Final – 2026
 
-Carlos Morán
+---
 
-Proyecto Final – 2026.
+<p align="center">
+  🎬 **CineMax – Sistema de Reservas de Cine**
+  <br>
+  <i>Organizando funciones, administrando asientos y facilitando reservas.</i>
+</p>
