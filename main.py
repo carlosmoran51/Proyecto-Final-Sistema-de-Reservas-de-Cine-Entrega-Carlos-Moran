@@ -1,7 +1,7 @@
 
 # ============================================================
 # CineMax - Sistema de Reservas
-# Proyecto Final - Cisco NetAcad
+# Proyecto Final 2026 T4 Introduccion a Python - ITLA
 # ============================================================
 
 DIAS = [
